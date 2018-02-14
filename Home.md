@@ -1,6 +1,6 @@
 # GAME PILLARS
 
-“I am <link to your linkedIn>(NAME LASTNAME), student of the
+“I am <www.linkedin.com/in/orioldedios>(Oriol de Dios), student of the
 <https://www.citm.upc.edu/ing/estudis/graus-videojocs/>(Bachelor’s Degree in
 Video Games by UPC at CITM). This content is generated for the second year’s
 subject Project 2, under supervision of lecturer
