@@ -7,12 +7,12 @@ subject Project 2, under supervision of lecturer
 <https://es.linkedin.com/in/ricardpillosu>(Ricard Pillosu).”
 
 ## What is a game pillar?
--Siempre que empezamos a diseñar un juego desde 0 debemos establecer unos  parámetros que delimiten dicho juego y que nos guien  durante el proceso de diseño y producción.
--Cada juego tiene diferentes dependiendo del tipo de material que quieran producir.
--Los pilares de los videojuegos son las fundaciones de los videojuegos. 
--Son las características a las que se les dará prioridad en el desarrollo de un videojuego.
--Son conceptos primarios y fundamentales que nuestro juego debe cumplir una vez establecidos.
--Acaban siendo unos 3-5 elementos que el juego quiere basarse y explorar.
+ -Siempre que empezamos a diseñar un juego desde 0 debemos establecer unos  parámetros que delimiten dicho juego y que nos guien  durante el proceso de diseño y producción.
+ -Cada juego tiene diferentes dependiendo del tipo de material que quieran producir.
+ -Los pilares de los videojuegos son las fundaciones de los videojuegos. 
+ -Son las características a las que se les dará prioridad en el desarrollo de un videojuego.
+ -Son conceptos primarios y fundamentales que nuestro juego debe cumplir una vez establecidos.
+ -Acaban siendo unos 3-5 elementos que el juego quiere basarse y explorar.
 
 ## What good does it do to?
 -Ayuda a tu equipo a comprender como irá todo el desarrollo y a hacer más fácil/crítica su comprensión de como está y debe ser el desarrollo.
