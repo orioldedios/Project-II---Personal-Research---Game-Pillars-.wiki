@@ -7,6 +7,8 @@ subject Project 2, under supervision of lecturer
 <https://es.linkedin.com/in/ricardpillosu>(Ricard Pillosu).”
 
 ## What is a game pillar?
+Every time we begin a game design from zero, we need to stablish a few parameters that delimitate that game and guide us during the process of design and production. This parameters are known as **Pillar Design Games** and they are the basic fundamental basis of every videogame. Of course every different game has a different set of Game Pillars (depending of the type of matherial that designers want to make) but we have to take in account that these Pillars will be the characteristics that the videogame will take more importance in the production and design of the videogame. In conclusion, they are about 3 to 5 prymary and fundamental concepts that our game wants to explore and be based on. Also, they have to be respected and fulfill once they are stablished.
+
 -Siempre que empezamos a diseñar un juego desde 0 debemos establecer unos  parámetros que delimiten dicho juego y que nos guien  durante el proceso de diseño y producción.  
 -Cada juego tiene diferentes dependiendo del tipo de material que quieran producir.  
 -Los pilares de los videojuegos son las fundaciones de los videojuegos.  
