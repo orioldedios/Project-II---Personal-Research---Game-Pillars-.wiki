@@ -7,43 +7,44 @@ subject Project 2, under supervision of lecturer
 <https://es.linkedin.com/in/ricardpillosu>(Ricard Pillosu).”
 
 ## What is a game pillar?
-Every time we begin a game design from zero, we need to stablish a few parameters that delimitate that game and guide us during the process of design and production. This parameters are known as **Pillar Design Games** and they are the basic fundamental basis of every videogame. Of course every different game has a different set of Game Pillars (depending of the type of matherial that designers want to make) but we have to take in account that these Pillars will be the characteristics that the videogame will take more importance in the production and design of the videogame. In conclusion, they are about 3 to 5 prymary and fundamental concepts that our game wants to explore and be based on. Also, they have to be respected and fulfill once they are stablished.
-
--Siempre que empezamos a diseñar un juego desde 0 debemos establecer unos  parámetros que delimiten dicho juego y que nos guien  durante el proceso de diseño y producción.  
--Cada juego tiene diferentes dependiendo del tipo de material que quieran producir.  
--Los pilares de los videojuegos son las fundaciones de los videojuegos.  
--Son las características a las que se les dará prioridad en el desarrollo de un videojuego.  
--Son conceptos primarios y fundamentales que nuestro juego debe cumplir una vez establecidos.  
--Acaban siendo unos 3-5 elementos que el juego quiere basarse y explorar.  
+Every time we begin a game design from zero, we need to stablish a few parameters that delimitate and guide the process of design and production. This parameters are known as **Pillar Design Games** and they are the basic fundamental basis of every videogame. Of course every different game has a different set of Game Pillars (depending of the type of matherial that designers want to make) but we have to take in account that these Pillars will be the characteristics that the videogame will take more in consideration in the production and design of itself. In conclusion, they are about 3 to 5 prymary and fundamental concepts that our game wants to explore and be based on. Also, they have to be respected and fulfill once they are stablished.
 
 ## What good does it do to?
--Ayuda a tu equipo a comprender como irá todo el desarrollo y a hacer más fácil/crítica su comprensión de como está y debe ser el desarrollo.  
--Estos temas y aspectos sirven también para crear un proyecto cohesivo.  
--Delimitan el desarrollo del juego (they are our first and last stopfor the game design decisions).  
+Pillar Games are esential in every videogame for many reasons. They help your team to understand how the project will be developed and also make more easy and accurate their comprension about how it should be done. These issues and aspects also serve to create a cohesive project and delimit it. They are our first and last stop for the game design decisions
 
 ## Some examples.
--Indie Game  
--AAA (The last of us)  
--Estudio en concreto  
+As we have said before, all videogames developed have their Pillar Games. One example is *The Last of Us*, that has the following ones:  
+
+**Crafting:** Along the videogame, there are a lot of abandoned objects for all the map. So, for making a good progress, crafting with this dump objects is necessary.  
+**Story:** As the most of *Naughty Dog*'s videogames, the Story is one esential part in *The Last of Us*.  
+**AI partners:** The game is all about building a relationship between the player’s character with the AI partners you meet throughout your journey.  
+**Stealth:** Combat is used in this game, but if you avoid it, the game can be a lot easier and confortable. So player are encouraged to play more stealthily  
+
+Also, there are some studios that have their own's Game Pillars for all their videogames. *Paradox -interactive* is an example:  
+
 
 ## How can we fix a game pillar?
-1.Lista de ideas de qué irá el juego (lluvia de ideas).  
-2.Ordenar en tres bloques (prejugar, jugar, volver a jugar).  
-3.Filtrar  
-4.Esta mecánica/idea se ajusta al design?Satisface alguno de nuestros pilares? Si no se ajusta o satisface bagamente alguno de los pilares se debe descartar por mucho que nos guste la idea en sí.  
-5.Es original?  
+The process to fix a game pillar into a game is quite simple. However, we have to be carefully. Here you have one method for chose wisely:
 
-## Tings to take in account for not spoil our game?
--Si no se es fiel nos desviamos y la cagamos (se debe contrarrestar con lo que planteamos en un principio).  
--Si nos pasamos a ideas no llegaremos a desarrollarlo (debemos contrarrestar siempre los recursos de los que disponemos así como el tiempo).  
--No pasarse con los pilares (si intentamos definir 100 pilares los jugadores se verán saturados a conceptos).  
--Si creas un juego basado en pilares existentes y vas a cambiar alguno de éstos/meter alguno nuevo hay riesgo de que puedas cagarla y desvalancear/dañar mecánicas existentes.  
--Siempre tener en cuenta los pilares antes de añadir nuevas mecánicas/conceptos (Ejemplo: Meter ítems extras que no son necesarios y no inciden en el nivel pueden distraernos del objetivo principal. Si metes una caja en un sitio donde quieres que el jugador pase rápido, conseguirás que el tio se pare).  
--Todo lo que crees tiene que ser relevante en el juego. Añadir un concepto simplemente "porque mola" suele ser una mala idea.  
+1.First of all, if you dont have any ideas about how the game will be, you can do a **Brain Storming** writing down the maximum concepts about how can be your game.    
+2.Then, when you have a list, you have to arrenge all this ideas in three blocks:  
+**Before playing:** It is for all concepts that a future player will take in account before playing (aparency, themes, art...).  
+**In Game:** This involve all that players will be doing when playing (gameplay mechanics). 
+**After Playing:** Basically, it is for the ideas related with replayability (challenge, rankings...).  
+3.Then you have to pass each concept for these filters.  
+4.Finally, you have to ensure yourself that your ideas are original. 
+
+**NOTE:** At least we have to have from 3 to 8 pillars. If we have too many we can feed up the player. Also, if we have Pillars in excess, we will take the risk of saturate our development team with work. If you create a game based in exsisting Game Pillars and you are going to add or change one of them, you can also spoil the gameplay (unbalance or hurt existing functional mechanics, for example).  
+
+## Tings to take in account for not spoil our game
+Although we have elected our Pillar Design Games, we have to take in account that, in every game development, the design is changing continually, so we will make changes and additions during this process (adding mechanics, deleting items...). So we have to take some things into account:  
+
+**Loyalty:** If we aren't loyal to the game pillars we can turn aside the original design. We allways have to thing about what we set at first.  
+**Enough is good:** If we make too many changes in our design, we will not be able to perform the game. We always have to consider the means and time that we have.    
+**Relevance:**  All you put in the game have to be relevant. Adding a new concept just because *it's cool* is usually a bad idea.  
+**Ask ourselves two questions:** This mechanic/idea fit with de design? It satisfy some of our Game Pillars? If the awnser is NO we have to discard the idea (as much we like it).  
+
+**NOTE:** We always have to think about the Game Pillars before adding new mechanics/concepts.  
 
 ##Summary
--Los fijas al principio.  
--Informan del diseño global del juego desde un principio.  
--Es un a herramienta que crea un diseño cohesivo.  
--Permite hacer decisiones de diseño acertadas y evitar cagadas.  
--Ningún diseño es perfecto y está en continuo cambio.  
+Summarizing, Game Design Pillars are concepts and ideas fixed at the beginning of a game. They inform of the global game design from the start and help us to make accurates decisions (and avoid fails). They also are a tool that make a cohesive design. Finally, there's not a perfect static design, so we have to keep in mind our Game Pllars every time we work with our project.  
