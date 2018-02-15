@@ -59,4 +59,10 @@ Although we have elected our Pillar Design Games we must take in account that in
 **NOTE:** We always have to think about the Game Pillars before adding new mechanics/concepts.  
 
 ## Summary
-Summarizing, Game Design Pillars are concepts and ideas fixed at the beginning of a game. They inform of the global game design from the start and help us to make accurate decisions (and avoid fails). They also are a tool that make a cohesive design. Finally, there's not a perfect static design, so we must keep in mind our Game Pillars every time we work with our project.  
+Summarizing, Game Design Pillars are concepts and ideas fixed at the beginning of a game. They inform of the global game design from the start and help us to make accurate decisions (and avoid fails). They also are a tool that make a cohesive design. Finally, there's not a perfect static design, so we must keep in mind our Game Pillars every time we work with our project. 
+
+##Links to documentation  
+[Design Pillars, the core of your game](https://www.gamasutra.com/blogs/MaxPears/20171012/307469/Design_Pillars__The_Core_of_Your_Game.php) 
+[Technical Game Design  - Pillars](http://technicalgamedesign.blogspot.com.es/2011/04/pillars.html)  
+[Paradox Interactive Official Page](https://www.paradoxinteractive.com/en/)  
+[ThursDev - Game Design Pillars](https://www.youtube.com/watch?v=_EtxKlctpXw)  
