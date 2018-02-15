@@ -33,15 +33,16 @@ Also, there are some studios that have their own's Game Pillars for all their vi
 ## How can we fix a game pillar?
 The process to fix a game pillar into a game is quite simple. However, we must be carefully. Here you have one method for choose wisely:
 
-1.First, if you don’t have any ideas about how the game will be, you can do a **Brain Storming** writing down the maximum concepts about how your game can be.  
+**1.** First, if you don’t have any ideas about how the game will be, you can do a **Brain Storming** writing down the maximum concepts about how your game can be.  
 ![BS](https://github.com/orioldedios/Project-II---Personal-Research---Game-Pillars-/blob/master/docs/BS.jpg)  
-2.Then, when you have a list, you must arrange all this ideas in three blocks:  
+**2.** Then, when you have a list, you must arrange all this ideas in three blocks:  
 **Before playing:** It is for all concepts that a future player will take in account before playing (aparency, themes, art...).  
 **In Game:** This involve all that players will be doing when playing (gameplay mechanics).  
 **After Playing:** Basically, it is for the ideas related with replay (challenge, rankings...).  
-3.Then you must pass each concept for these filters:
+**3.** Then you must pass each concept for these filters:  
 ![Filters_1](https://github.com/orioldedios/Project-II---Personal-Research---Game-Pillars-/blob/master/docs/Filters_1.png) 
-4.Finally, you should ensure yourself that your ideas are original. ![Filters_2](https://github.com/orioldedios/Project-II---Personal-Research---Game-Pillars-/blob/master/docs/Filters_2.png)
+**4.** Finally, you should ensure yourself that your ideas are original.  
+![Filters_2](https://github.com/orioldedios/Project-II---Personal-Research---Game-Pillars-/blob/master/docs/Filters_2.png)  
 
 **NOTE:** At least we must have from 3 to 8 pillars. If we have too many we can feed up the player. Also, if we have Pillars in excess, we will take the risk of saturate our development team with work.  
 
@@ -57,5 +58,5 @@ Although we have elected our Pillar Design Games we must take in account that in
 
 **NOTE:** We always have to think about the Game Pillars before adding new mechanics/concepts.  
 
-##Summary  
+## Summary
 Summarizing, Game Design Pillars are concepts and ideas fixed at the beginning of a game. They inform of the global game design from the start and help us to make accurate decisions (and avoid fails). They also are a tool that make a cohesive design. Finally, there's not a perfect static design, so we must keep in mind our Game Pillars every time we work with our project.  
